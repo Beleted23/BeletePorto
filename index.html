@@ -1,0 +1,197 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </head>
+    <body>
+    <div id="header">
+        <div class="container">
+        <nav>
+        <img src="/images/Blogo.PNG" class="logo">
+        <ul>
+            <li><a href="#" onclick="showSection('header')">Home</a></li>
+            <li><a href="#" onclick="showSection('about')">about</a></li>
+            <!-- <li><a href="#" onclick="showSection('My services')">Services</a></li> -->
+            <li><a href="#" onclick="showSection('Portfolio')">Portfolio</a></li>
+            <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="header-text">
+        <p>Software engineer</p>
+        <h1>Hi, I'm <span>Belete <br>D</span> from USA</h1>
+    </div>
+        </div>
+    </div> 
+    <!-- ............................about.......... -->
+    <div id="about">
+    <div class="row">
+        <div class="about-col-1">
+            <img src="/images/Belete.PNG">
+        </div>
+        <div class="about-col-2">
+            <h1 class="sub-title" >About Me</h1>
+        <p>I am a passionate web developer with skills in frontend technologies, including HTML, CSS, and JavaScript, as well as user experience design. I hold a Frontend certification from Evangadi and have gained valuable experience as a customer service representative and team leader in a frontend bootcamp.</p>
+        <div class="tab-titles">
+            <p class="tab-links active-links" onclick="opentab('skills',event)">Skills</p>
+            <p class="tab-links" onclick="opentab('Experiance',event)">Experiance</p>
+            <p class="tab-links" onclick="opentab('Education',event) ">Education</p>
+        </div>
+        <div class="tab-contents active-tab" id="skills">
+        <ul>
+            <li><span>Frontend</span><br>web developer</li>
+            <li><span>HTML/CSS/JS</span><br>web app developer</li>
+            <li><span>UX/Debugging and Testing</span><br>Knowledge of how to present information in a user-friendly manner</li>
+        </ul>
+        </div>
+        <div class="tab-contents active-tab" id="Experiance">
+        <ul>
+            <li><span>2016</span><br>internship at Mountlake Terrace</li>
+            <li><span>2024</span><br>customer service representative at securitias</li>
+            <li><span>2024</span><br>Team Leader, Evangadi Online Frontend Bootcamp</li>
+        </ul>
+        </div>
+            </div>
+        <div class="tab-contents active-tab" id="Education">
+        <ul>
+            <li><span>2024 </span><br>Frontend certification from Evangadi</li>
+            <li><span>2024</span><br>Associated Degree  of network design and administration from seattle central college</li>
+            <li><span>2016 </span><br>Information technology certificate from Year Up</li>
+        </ul>
+        </div>
+        
+        </div>
+    </div>
+    </div>
+
+<!-- .....................Portfolio................ -->
+<div id="Portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/photo1.PNG" alt="Project 1">
+                <div class="layer">
+                    <h3>Project 1</h3>
+                    <p>Description of your project.</p>
+                    <a href="https://github.com/username/repository1" class="work-link" target="_blank">
+                        <i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/photo2.PNG" alt="Project 2">
+                <div class="layer">
+                    <h3>Project 2</h3>
+                    <p>Description of your project.</p>
+                    <a href="http://localhost:3000/Netflix-Clones-2024" class="work-link" target="_blank">
+                        <i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/amazonproje.png" alt="Project 3">
+                <div class="layer">
+                    <h3>Project 3</h3>
+                    <p>Description of your project.</p>
+                    <a href="https://belete-amazonclone-project.netlify.app/" class="work-link" target="_blank">
+                        <i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+    <!-- .............Contact me................... -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title" style="font-size: 2em;">Contact me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> beboss6278@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 2066376278</p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <p>You can download my résumé <a href="/images/Belete D Resume2024.pdf" download>here</a>.</p>
+                </div>
+                <div class="contact-right">
+                    <div class="form-container">
+                        <form action="https://formspree.io/f/xnnjdkno" method="POST">
+                            <div class="form-group">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message:</label>
+                                <textarea id="text" name="text" rows="4" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <button type="submit">Submit</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+  <script>
+    function showSection(sectionId) {
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(section => {
+            section.classList.remove('active');
+            section.style.display = 'none';  
+        });
+
+        const selectedSection = document.getElementById(sectionId);
+        if (selectedSection) {
+            selectedSection.style.display = 'block'; 
+            requestAnimationFrame(() => {
+                selectedSection.classList.add('active');
+                selectedSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        }
+
+        const links = document.querySelectorAll('nav ul li a');
+        links.forEach(link => {
+            link.classList.remove('active');
+            if (link.textContent.toLowerCase() === sectionId) {
+                link.classList.add('active');
+            }
+        });
+    }
+
+    function opentab(tabName, event) {
+        const tabs = document.querySelectorAll('.tab-contents');
+        tabs.forEach(tab => {
+            tab.classList.remove('active-tab');
+        });
+
+        const activeTab = document.getElementById(tabName);
+        if (activeTab) {
+            activeTab.classList.add('active-tab');
+        }
+
+        const links = document.querySelectorAll('.tab-links');
+        links.forEach(link => {
+            link.classList.remove('active-links');
+        });
+
+        event.currentTarget.classList.add('active-links');
+    }
+</script>
+</div>
+    </body>
+    </html>
+
